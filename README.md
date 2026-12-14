@@ -600,7 +600,7 @@ integration_test/
 
 **MD. Taufiqul Islam Shrabon** · Flutter Developer
 
-📧 shrabonewmc009@gmail.com · 💼 [LinkedIn](linkedin.com/in/md-taufiqul-islam-shrabon) · 🐙 [GitHub](https://github.com/Shrabonnn)
+📧 shrabonewmc009@gmail.com · 💼 [LinkedIn](https://www.linkedin.com/in/md-taufiqul-islam-shrabon) · 🐙 [GitHub](https://github.com/Shrabonnn)
 
 > 🔒 **Want to see the code?** Email me and I will give you temporary read access to the private repository, or walk you through it live.
 
